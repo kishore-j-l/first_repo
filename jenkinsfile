@@ -7,14 +7,14 @@ pipeline
 		{
 			steps
 			{
-				gcc sample.c -o sample
+				sh 'gcc sample.c -o sample'
 			}
 		}
 		stage("Run")
 		{
 			steps
 			{
-				./sample
+				sh './sample'
 			}
 		}
 	}
